@@ -12,3 +12,4 @@ Site: https://beldugan.github.io/lectii/
 Dacă modifici un manual sau un proiect de lecție, pachetele se refac cu același script; adresele orelor rămân aceleași.
 
 - `ompt/teste/` – testele lui Stefan L. (OMPT-A) după fiecare lecție: criptate, se deschid cu linkul personal; răspunsurile ajung în Google Sheet (barem doar în Apps Script).
+- `bac/teste/` – testele lui David I. (BAC M2 2027) după fiecare lecție: criptate, se deschid cu linkul personal; răspunsurile ajung în Google Sheet (barem doar în Apps Script).
